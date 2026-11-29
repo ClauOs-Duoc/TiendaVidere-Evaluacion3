@@ -1,4 +1,8 @@
-const API_URL = 'http://localhost:8080';
+// si existe una variable VITE_API_URL
+// usa esa dirección. Si no existe, sigue usando localhost:8080. 
+// Así todo funciona igual y lo dejo listo para poder
+// Meter la Api a la nubee en un futuro
+const API_URL = import.meta.env?.VITE_API_URL ?? 'http://localhost:8080';
 
 const CABECERA_JSON = { 'Content-Type': 'application/json' };
 
