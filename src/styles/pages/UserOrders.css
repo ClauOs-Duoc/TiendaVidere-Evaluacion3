@@ -1,0 +1,13 @@
+.user-orders {
+    margin-block: 2rem;
+    color: white;
+}
+
+.user-orders__fila {
+    row-gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.user-orders__col {
+    display: flex;
+}

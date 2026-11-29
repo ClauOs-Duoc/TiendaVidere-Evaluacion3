@@ -1,0 +1,46 @@
+.card.order-card {
+    height: 100%;
+    width: 100%;
+    padding: 1rem;
+    border: solid #000000;
+    background-color: lightslategrey;
+}
+
+.order-card__cuerpo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+    overflow-wrap: anywhere;
+}
+
+.order-card__fecha {
+    font-size: 0.9rem;
+    opacity: 0.85;
+}
+
+.order-card__items {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-block: 0.5rem;
+    border-block: solid 1px #000000;
+}
+
+.order-card__item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.order-card__imagen {
+    width: 3rem;
+    aspect-ratio: 1;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.order-card__total {
+    font-weight: bold;
+    margin-top: auto;
+}
